@@ -53,10 +53,3 @@ btser-vasp /path/to/videos
   cleaning up the temp file if anything fails. Those `temp_*` files are
   ignored if they are encountered during the scan.
 * Symlinks are not followed, so the recursive walk cannot loop.
-
----
-
-## Credits
-
-Combines [btser](https://github.com/sambrim/btser) and
-[vasp-rust](https://github.com/sambrim/vasp-rust).
